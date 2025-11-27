@@ -1,0 +1,2 @@
+{% set context = inventory.parameters.applications[input_params.app_context] %}
+{{ context | yaml }}

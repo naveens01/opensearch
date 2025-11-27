@@ -1,0 +1,6 @@
+{{- if eq $.Values.deploymentArch "mcsp" -}}
+{{- $empty:= "" -}}
+{{- if not ( contains "sha" $.Values.image.tag) -}}
+{{- $_ := $empty | required "sha digest in imageTag for opensearch is required" -}}
+{{- end -}}
+{{- end -}}
